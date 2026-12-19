@@ -38,5 +38,3 @@ Welcome Krishna
 
 ## Result
 Successfully wrote a Python program that creates a `Student` class with a **default (non-parameterized) constructor**. The constructor stores the name entered by the user, and the `show()` method prints the message along with a welcome to the student.
-
-**Note:** The exact wording of the welcome line (for example, `Welcome Krishna` or `Welcome to the class, Krishna`) may differ in your lab's expected output, so check the sample output in your question before submitting.
