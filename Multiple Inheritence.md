@@ -61,5 +61,3 @@ Division: 4.0
 
 ## Result
 Successfully wrote a Python program that demonstrates **Multiple Inheritance**. The `Derived` class inherits `Summation()` from `Calculation1` and `Subtraction()` from `Calculation2`, and adds its own `Division()` method, so one object can perform all three operations.
-
-**Note:** The `/` operator always returns a float in Python, which is why the division result is `4.0` and not `4`. If the second number is `0`, the program raises a `ZeroDivisionError`.
